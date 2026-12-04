@@ -11,6 +11,8 @@
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.jupiter.version>5.11.4</junit.jupiter.version>
+        <!-- Default demo; override with -Dexec.mainClass=com.paynestsystem.app.RoutingDemo -->
+        <exec.mainClass>com.paynestsystem.app.PayNestApplication</exec.mainClass>
     </properties>
 
     <dependencies>
@@ -44,7 +46,7 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.5.0</version>
                 <configuration>
-                    <mainClass>com.paynestsystem.app.PayNestApplication</mainClass>
+                    <mainClass>${exec.mainClass}</mainClass>
                 </configuration>
             </plugin>
         </plugins>

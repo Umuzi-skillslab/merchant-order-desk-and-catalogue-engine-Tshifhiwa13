@@ -41,4 +41,15 @@ public final class RandFormat {
     public static String rand(double amount) {
         return "R" + format(BigDecimal.valueOf(amount));
     }
+
+    /**
+     * Formats a {@link BigDecimal} amount with the Rand symbol, e.g. {@code R2510,00}.
+     * Used by routing reasons, risk reasons and the decision log so they never touch {@code double}.
+     *
+     * @param amount the amount to format
+     * @return the formatted amount with the currency symbol
+     */
+    public static String rand(BigDecimal amount) {
+        return "R" + format(amount);
+    }
 }
