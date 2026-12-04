@@ -111,6 +111,7 @@ For every payment attempt the system answers three questions: **which processor 
 ### Run the routing demo
 
 ```bash
+cd paynestsystem
 mvn clean test
 mvn compile exec:java -Dexec.mainClass=com.paynestsystem.app.RoutingDemo
 ```
